@@ -1,0 +1,180 @@
+{
+  "source": "Result lines shown by the calculator on fpvdrone.racing/tools/flight-time-calculator for these inputs",
+  "captured": "2026-12-25",
+  "cases": [
+    {
+      "id": "flight-default",
+      "locale": "en",
+      "input": {
+        "mode": "current",
+        "capacityMah": 1300,
+        "cells": 6,
+        "chemistry": "lipo",
+        "usablePct": 80,
+        "avgCurrentA": 20
+      },
+      "rows": [
+        {
+          "label": "Flight time",
+          "value": "3.1 min"
+        },
+        {
+          "label": "Flight time (mm:ss)",
+          "value": "3:07 min:s"
+        },
+        {
+          "label": "Pack nominal voltage",
+          "value": "22.2 V"
+        },
+        {
+          "label": "Energy",
+          "value": "28.9 Wh"
+        },
+        {
+          "label": "Current used",
+          "value": "20.0 A"
+        }
+      ],
+      "message": null,
+      "notes": []
+    },
+    {
+      "id": "flight-weight",
+      "locale": "en",
+      "input": {
+        "mode": "weight",
+        "capacityMah": 3000,
+        "cells": 4,
+        "chemistry": "liion",
+        "usablePct": 80,
+        "weightG": 650,
+        "efficiencyGPerW": 6.5
+      },
+      "rows": [
+        {
+          "label": "Flight time",
+          "value": "20.7 min"
+        },
+        {
+          "label": "Flight time (mm:ss)",
+          "value": "20:44 min:s"
+        },
+        {
+          "label": "Pack nominal voltage",
+          "value": "14.4 V"
+        },
+        {
+          "label": "Energy",
+          "value": "43.2 Wh"
+        },
+        {
+          "label": "Current used",
+          "value": "6.9 A"
+        }
+      ],
+      "message": null,
+      "notes": []
+    },
+    {
+      "id": "flight-usable-invalid",
+      "locale": "en",
+      "input": {
+        "mode": "current",
+        "capacityMah": 1300,
+        "cells": 6,
+        "usablePct": 5,
+        "avgCurrentA": 20
+      },
+      "rows": [],
+      "message": "Usable capacity must be between 10 and 100 %.",
+      "notes": []
+    },
+    {
+      "id": "flight-default",
+      "locale": "ro",
+      "input": {
+        "mode": "current",
+        "capacityMah": 1300,
+        "cells": 6,
+        "chemistry": "lipo",
+        "usablePct": 80,
+        "avgCurrentA": 20
+      },
+      "rows": [
+        {
+          "label": "Timp de zbor",
+          "value": "3,1 min"
+        },
+        {
+          "label": "Timp de zbor (mm:ss)",
+          "value": "3:07 min:s"
+        },
+        {
+          "label": "Tensiunea nominală a pachetului",
+          "value": "22,2 V"
+        },
+        {
+          "label": "Energie",
+          "value": "28,9 Wh"
+        },
+        {
+          "label": "Curent folosit",
+          "value": "20,0 A"
+        }
+      ],
+      "message": null,
+      "notes": []
+    },
+    {
+      "id": "flight-weight",
+      "locale": "ro",
+      "input": {
+        "mode": "weight",
+        "capacityMah": 3000,
+        "cells": 4,
+        "chemistry": "liion",
+        "usablePct": 80,
+        "weightG": 650,
+        "efficiencyGPerW": 6.5
+      },
+      "rows": [
+        {
+          "label": "Timp de zbor",
+          "value": "20,7 min"
+        },
+        {
+          "label": "Timp de zbor (mm:ss)",
+          "value": "20:44 min:s"
+        },
+        {
+          "label": "Tensiunea nominală a pachetului",
+          "value": "14,4 V"
+        },
+        {
+          "label": "Energie",
+          "value": "43,2 Wh"
+        },
+        {
+          "label": "Curent folosit",
+          "value": "6,9 A"
+        }
+      ],
+      "message": null,
+      "notes": []
+    },
+    {
+      "id": "flight-usable-invalid",
+      "locale": "ro",
+      "input": {
+        "mode": "current",
+        "capacityMah": 1300,
+        "cells": 6,
+        "usablePct": 5,
+        "avgCurrentA": 20
+      },
+      "rows": [],
+      "message": "Capacitatea utilizabilă trebuie să fie între 10 și 100 %.",
+      "notes": []
+    }
+  ]
+}

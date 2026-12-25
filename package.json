@@ -1,0 +1,49 @@
+{
+  "name": "drone-flight-time-calculator",
+  "version": "1.0.0",
+  "description": "Drone flight time calculator: minutes in the air from battery capacity and average current, or from weight and hover efficiency. TypeScript, tested.",
+  "type": "module",
+  "license": "MIT",
+  "author": "fpvdrone.racing (https://fpvdrone.racing/)",
+  "homepage": "https://fpvdrone.racing/tools/flight-time-calculator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fpvdroneracing/drone-flight-time-calculator.git"
+  },
+  "bugs": "https://github.com/fpvdroneracing/drone-flight-time-calculator/issues",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "drone",
+    "fpv",
+    "flight-time",
+    "lipo",
+    "battery",
+    "calculator",
+    "typescript"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "vitest": "4.1.9"
+  }
+}
